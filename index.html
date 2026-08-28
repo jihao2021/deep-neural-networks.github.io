@@ -8,7 +8,7 @@
       content="Workshop site for Building Neural Networks for Deep Learning Applications, adapted from USC CARC course materials."
     >
     <title>Building Neural Networks</title>
-    <link rel="stylesheet" href="assets/styles.css?v=20260828e">
+    <link rel="stylesheet" href="assets/styles.css?v=20260828f">
   </head>
   <body>
     <header class="topbar">
@@ -383,27 +383,78 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
           <p class="eyebrow">Downloads</p>
           <h2 id="materials-title">Workshop materials</h2>
         </div>
-        <div class="materials-list">
-          <a href="decks/building-neural-networks.html">
-            <span>Slide deck page</span>
-            <span>HTML</span>
-          </a>
-          <a href="assets/materials/building-neural-networks-workshop.pdf">
-            <span>Slides PDF</span>
-            <span>2.0 MB</span>
-          </a>
-          <a href="assets/materials/building-neural-networks-workshop.pptx">
-            <span>PowerPoint deck</span>
-            <span>6.9 MB</span>
-          </a>
-          <a href="assets/materials/ANN.ipynb">
-            <span>ANN notebook</span>
-            <span>16 KB</span>
-          </a>
-          <a href="assets/materials/carc_conda_setup.py">
-            <span>CARC conda setup script</span>
-            <span>16 KB</span>
-          </a>
+        <div class="github-materials" aria-label="Workshop repository materials">
+          <div class="repo-header">
+            <div>
+              <p class="repo-path">uschpc / Building-NeuralNetworks</p>
+              <h3>Workshop asset browser</h3>
+            </div>
+            <a class="repo-button" href="https://github.com/uschpc/Building-NeuralNetworks">Source repo</a>
+          </div>
+
+          <div class="repo-file-list" aria-label="Material files">
+            <a class="repo-file" href="decks/building-neural-networks.html">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 5h16M4 12h16M4 19h10" />
+              </svg>
+              <span>
+                <strong>Slide deck page</strong>
+                <small>Fixed slide viewer for the workshop deck</small>
+              </span>
+              <em>HTML</em>
+            </a>
+            <a class="repo-file" href="assets/materials/building-neural-networks-workshop.pdf">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M14 2H6v20h12V6zM14 2v4h4" />
+              </svg>
+              <span>
+                <strong>building-neural-networks-workshop.pdf</strong>
+                <small>Printable slide deck</small>
+              </span>
+              <em>2.0 MB</em>
+            </a>
+            <a class="repo-file" href="assets/materials/building-neural-networks-workshop.pptx">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5" />
+              </svg>
+              <span>
+                <strong>building-neural-networks-workshop.pptx</strong>
+                <small>Editable PowerPoint source</small>
+              </span>
+              <em>6.9 MB</em>
+            </a>
+            <a class="repo-file" href="assets/materials/ANN.ipynb">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M8 4h8l4 4v12H4V4h4Zm8 0v5h4" />
+              </svg>
+              <span>
+                <strong>ANN.ipynb</strong>
+                <small>Fashion-MNIST PyTorch notebook</small>
+              </span>
+              <em>15 KB</em>
+            </a>
+            <a class="repo-file" href="assets/materials/carc_conda_setup.py">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m8 18-4-6 4-6M16 6l4 6-4 6M14 4l-4 16" />
+              </svg>
+              <span>
+                <strong>carc_conda_setup.py</strong>
+                <small>CARC conda environment setup script</small>
+              </span>
+              <em>14 KB</em>
+            </a>
+          </div>
+
+          <article class="script-viewer" aria-labelledby="script-viewer-title">
+            <div class="script-viewer-header">
+              <div>
+                <p class="repo-path">assets/materials</p>
+                <h3 id="script-viewer-title">carc_conda_setup.py</h3>
+              </div>
+              <a class="repo-button" href="assets/materials/carc_conda_setup.py">Download</a>
+            </div>
+            <pre class="script-code"><code data-script-preview data-script-src="assets/materials/carc_conda_setup.py">Loading script preview...</code></pre>
+          </article>
         </div>
         <p class="source-note">
           Adapted from the public workshop repository
@@ -417,6 +468,6 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
       <p>USC Center for Advanced Research Computing</p>
     </footer>
 
-    <script src="assets/site.js?v=20260828e"></script>
+    <script src="assets/site.js?v=20260828f"></script>
   </body>
 </html>

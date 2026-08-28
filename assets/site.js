@@ -19,6 +19,35 @@ tabButtons.forEach((button) => {
   button.addEventListener("click", () => activatePanel(button.dataset.panel));
 });
 
+const scriptPreview = document.querySelector("[data-script-preview]");
+
+function renderCodePreview(codeElement, sourceText) {
+  const lines = sourceText.replace(/\s+$/, "").split("\n");
+  const rows = lines.map((line, index) => {
+    const row = document.createElement("span");
+    row.className = "code-line";
+    row.dataset.line = String(index + 1);
+    row.textContent = line || " ";
+    return row;
+  });
+
+  codeElement.replaceChildren(...rows);
+}
+
+if (scriptPreview) {
+  fetch(scriptPreview.dataset.scriptSrc)
+    .then((response) => {
+      if (!response.ok) {
+        throw new Error("Script preview failed to load.");
+      }
+      return response.text();
+    })
+    .then((sourceText) => renderCodePreview(scriptPreview, sourceText))
+    .catch(() => {
+      scriptPreview.textContent = "Unable to load the script preview. Use the download link above to open the file.";
+    });
+}
+
 const homeDeckSlides = [
   {
     title: "Introduction to Artificial Neural Networks",
