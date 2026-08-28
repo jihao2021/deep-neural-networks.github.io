@@ -19,6 +19,84 @@ tabButtons.forEach((button) => {
   button.addEventListener("click", () => activatePanel(button.dataset.panel));
 });
 
+const homeDeckSlides = [
+  "Introduction to Artificial Neural Networks",
+  "Workshop Content",
+  "Deep Learning In Context",
+  "Why Deep Learning Grew Quickly",
+  "Transition To Neural Networks",
+  "Biological And Artificial Neurons",
+  "Input, Hidden, And Output Layers",
+  "Fashion-MNIST Classification Task",
+  "Inputs And Logits",
+  "Weights, Bias, And ReLU",
+  "Activation Calculation Review",
+  "Moving Activations Forward",
+  "Three Training Steps",
+  "Training Pipeline",
+  "Deep Learning Applications",
+  "Neural-Network Packages",
+  "PyTorch Tensors",
+  "PyTorch Workflow",
+  "Lab Task Restated",
+  "Anaconda And Jupyter Setup",
+  "CARC OnDemand",
+  "Working With Data",
+  "Import Required Modules",
+  "Define Training And Test Datasets",
+  "Define DataLoaders",
+  "Create The Model",
+  "Choose Loss And Optimizer",
+  "Define The Training Function",
+  "Evaluate On Test Data",
+  "Run The Epoch Loop",
+  "Save Model Weights",
+  "Load Model Weights",
+  "Make A Prediction",
+];
+const homeDeckImage = document.querySelector("[data-home-deck-image]");
+const homeDeckStatus = document.querySelector("[data-home-deck-status]");
+const homeDeckTitle = document.querySelector("[data-home-deck-title]");
+const homeDeckPreviousButton = document.querySelector("[data-home-deck-prev]");
+const homeDeckNextButton = document.querySelector("[data-home-deck-next]");
+
+function updateHomeDeck(index) {
+  if (!homeDeckImage) return;
+
+  const slideIndex = (index + homeDeckSlides.length) % homeDeckSlides.length;
+  const slideNumber = String(slideIndex + 1).padStart(2, "0");
+  const slideTitleText = homeDeckSlides[slideIndex];
+  const slideBase = homeDeckImage.dataset.slideBase || "assets/slides/building-neural-networks";
+
+  homeDeckImage.src = `${slideBase}/slide-${slideNumber}.png`;
+  homeDeckImage.alt = `Slide ${slideIndex + 1}: ${slideTitleText}.`;
+
+  if (homeDeckStatus) {
+    homeDeckStatus.textContent = `Slide ${slideNumber} of ${homeDeckSlides.length}`;
+  }
+
+  if (homeDeckTitle) {
+    homeDeckTitle.textContent = slideTitleText;
+  }
+}
+
+if (homeDeckImage) {
+  document.body.classList.add("home-deck-enhanced");
+
+  let homeDeckIndex = 0;
+  updateHomeDeck(homeDeckIndex);
+
+  homeDeckPreviousButton?.addEventListener("click", () => {
+    homeDeckIndex = (homeDeckIndex - 1 + homeDeckSlides.length) % homeDeckSlides.length;
+    updateHomeDeck(homeDeckIndex);
+  });
+
+  homeDeckNextButton?.addEventListener("click", () => {
+    homeDeckIndex = (homeDeckIndex + 1) % homeDeckSlides.length;
+    updateHomeDeck(homeDeckIndex);
+  });
+}
+
 const slideDocs = Array.from(document.querySelectorAll(".slide-doc"));
 const slideLinks = Array.from(document.querySelectorAll('.toc-list a[href^="#slide-"]'));
 const slideStatus = document.querySelector("[data-slide-status]");

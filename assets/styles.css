@@ -438,6 +438,60 @@ main > section:not(.hero) {
   font-weight: 800;
 }
 
+.home-deck-viewer {
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.home-deck-viewer .home-deck-toolbar {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.home-deck-enhanced .home-deck-toolbar {
+  display: grid;
+}
+
+.home-deck-frame {
+  margin: 0;
+  padding: clamp(12px, 2vw, 20px);
+  background:
+    linear-gradient(180deg, rgba(153, 0, 0, 0.03), transparent 50%),
+    #f7f5f0;
+}
+
+.home-deck-frame img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #ffffff;
+  border: 1px solid rgba(153, 0, 0, 0.12);
+  border-radius: 6px;
+  box-shadow: 0 14px 34px rgba(45, 18, 10, 0.1);
+}
+
+.home-deck-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px 20px;
+  border-top: 1px solid var(--line);
+}
+
+.home-deck-links span {
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .deck-link-card {
   display: grid;
   grid-template-columns: minmax(280px, 460px) 1fr;
@@ -998,6 +1052,13 @@ footer p {
 
   .deck-link-card,
   .slide-doc {
+    padding: 14px;
+  }
+
+  .home-deck-links {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
     padding: 14px;
   }
 
