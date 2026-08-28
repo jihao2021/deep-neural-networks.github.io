@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Workshop site for Building Neural Networks for Deep Learning Applications, adapted from USC CARC course materials."
+    >
+    <title>Building Neural Networks</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Building Neural Networks home">
+        <span class="brand-mark" aria-hidden="true">NN</span>
+        <span>Building Neural Networks</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#modules">Modules</a>
+        <a href="#lab">Lab</a>
+        <a href="#setup">Setup</a>
+        <a href="#materials">Materials</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/previews/slide-08.png"
+          alt="Workshop slide showing the Fashion-MNIST neural-network classification task."
+        >
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">USC Center for Advanced Research Computing</p>
+          <h1 id="hero-title">Building Neural Networks for Deep Learning Applications</h1>
+          <p class="hero-copy">
+            A practical workshop path from deep-learning concepts to a PyTorch model
+            trained on Fashion-MNIST.
+          </p>
+          <div class="hero-actions" aria-label="Primary material links">
+            <a class="button primary" href="assets/materials/building-neural-networks-workshop.pdf">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 20h14" />
+              </svg>
+              Slides PDF
+            </a>
+            <a class="button" href="assets/materials/ANN.ipynb">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M8 4h8l4 4v12H4V4h4Zm8 0v5h4" />
+              </svg>
+              Notebook
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="snapshot" id="overview" aria-labelledby="overview-title">
+        <div class="section-heading">
+          <p class="eyebrow">Workshop Map</p>
+          <h2 id="overview-title">From intuition to runnable model</h2>
+        </div>
+        <div class="snapshot-grid">
+          <article>
+            <span class="metric">33</span>
+            <span class="metric-label">slides</span>
+          </article>
+          <article>
+            <span class="metric">4</span>
+            <span class="metric-label">sections</span>
+          </article>
+          <article>
+            <span class="metric">28 x 28</span>
+            <span class="metric-label">Fashion-MNIST images</span>
+          </article>
+          <article>
+            <span class="metric">PyTorch</span>
+            <span class="metric-label">hands-on framework</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="module-section" id="modules" aria-labelledby="modules-title">
+        <div class="section-heading">
+          <p class="eyebrow">Sections</p>
+          <h2 id="modules-title">Course modules</h2>
+        </div>
+        <div class="module-grid">
+          <article class="module-card">
+            <p class="module-number">01</p>
+            <h3>Introduction to Deep Learning</h3>
+            <p>
+              Deep learning as a machine-learning subfield, inspired by artificial
+              neural networks and accelerated by data, storage, and GPUs.
+            </p>
+            <ul>
+              <li>Computer vision</li>
+              <li>Text generation</li>
+              <li>Speech recognition</li>
+              <li>Game-playing systems</li>
+            </ul>
+          </article>
+          <article class="module-card">
+            <p class="module-number">02</p>
+            <h3>Neural Networks</h3>
+            <p>
+              Input, hidden, and output layers, forward propagation, cost
+              calculation, backpropagation, and the training pipeline.
+            </p>
+            <ul>
+              <li>Layer structure</li>
+              <li>Weights and activations</li>
+              <li>Loss and optimization</li>
+              <li>Training feedback loop</li>
+            </ul>
+          </article>
+          <article class="module-card">
+            <p class="module-number">03</p>
+            <h3>Applications and Packages</h3>
+            <p>
+              A quick pass through common deep-learning applications and the
+              packages used in production and research workflows.
+            </p>
+            <ul>
+              <li>Vision tasks</li>
+              <li>Language tasks</li>
+              <li>TensorFlow</li>
+              <li>PyTorch</li>
+            </ul>
+          </article>
+          <article class="module-card">
+            <p class="module-number">04</p>
+            <h3>Building with PyTorch</h3>
+            <p>
+              A full Fashion-MNIST workflow: load data, define a model, train,
+              evaluate, save, reload, and make predictions.
+            </p>
+            <ul>
+              <li>Tensors and datasets</li>
+              <li>DataLoader batches</li>
+              <li>Model class</li>
+              <li>Inference</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="slide-tour" aria-labelledby="slide-tour-title">
+        <div class="section-heading">
+          <p class="eyebrow">Slides</p>
+          <h2 id="slide-tour-title">Key visuals from the workshop</h2>
+        </div>
+        <div class="slide-grid">
+          <figure>
+            <img src="assets/previews/slide-01.png" alt="Title slide for Introduction to Artificial Neural Networks.">
+            <figcaption>Workshop title and presenter</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/previews/slide-03.png" alt="Slide describing deep-learning examples.">
+            <figcaption>Deep-learning applications</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/previews/slide-13.png" alt="Slide listing forward propagation, cost, and backward propagation.">
+            <figcaption>Training a neural network</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/previews/slide-18.png" alt="Slide showing the PyTorch machine-learning workflow.">
+            <figcaption>PyTorch workflow</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/previews/slide-26.png" alt="Slide about creating neural network models and GPU availability.">
+            <figcaption>Model creation</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/previews/slide-33.png" alt="Slide about making predictions with a trained model.">
+            <figcaption>Predictions</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="lab-section" id="lab" aria-labelledby="lab-title">
+        <div class="section-heading">
+          <p class="eyebrow">Notebook</p>
+          <h2 id="lab-title">Fashion-MNIST lab path</h2>
+        </div>
+        <div class="lab-layout">
+          <div class="lab-tabs" role="tablist" aria-label="Notebook sections">
+            <button class="tab-button active" type="button" role="tab" aria-selected="true" aria-controls="panel-data" id="tab-data" data-panel="panel-data">
+              Data
+            </button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="panel-model" id="tab-model" data-panel="panel-model">
+              Model
+            </button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="panel-train" id="tab-train" data-panel="panel-train">
+              Train
+            </button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="panel-predict" id="tab-predict" data-panel="panel-predict">
+              Predict
+            </button>
+          </div>
+
+          <article class="lab-panel active" role="tabpanel" tabindex="0" id="panel-data" aria-labelledby="tab-data">
+            <h3>Load data with Dataset and DataLoader</h3>
+            <p>
+              The notebook uses TorchVision to download Fashion-MNIST, transforms
+              image samples into tensors, then batches them with DataLoader.
+            </p>
+            <pre><code>from torchvision import datasets
+from torchvision.transforms import ToTensor
+from torch.utils.data import DataLoader
+
+training_data = datasets.FashionMNIST(
+    root="data",
+    train=True,
+    download=True,
+    transform=ToTensor(),
+)
+
+test_data = datasets.FashionMNIST(
+    root="data",
+    train=False,
+    download=True,
+    transform=ToTensor(),
+)
+
+train_dataloader = DataLoader(training_data, batch_size=64)
+test_dataloader = DataLoader(test_data, batch_size=64)</code></pre>
+          </article>
+
+          <article class="lab-panel" role="tabpanel" tabindex="0" id="panel-model" aria-labelledby="tab-model" hidden>
+            <h3>Define the neural network</h3>
+            <p>
+              The model flattens each 28 x 28 image and sends it through two
+              ReLU hidden layers before producing ten logits.
+            </p>
+            <pre><code>from torch import nn
+
+class NeuralNetwork(nn.Module):
+    def __init__(self):
+        super(NeuralNetwork, self).__init__()
+        self.flatten = nn.Flatten()
+        self.linear_relu_stack = nn.Sequential(
+            nn.Linear(28 * 28, 512),
+            nn.ReLU(),
+            nn.Linear(512, 512),
+            nn.ReLU(),
+            nn.Linear(512, 10),
+        )
+
+    def forward(self, x):
+        x = self.flatten(x)
+        logits = self.linear_relu_stack(x)
+        return logits</code></pre>
+          </article>
+
+          <article class="lab-panel" role="tabpanel" tabindex="0" id="panel-train" aria-labelledby="tab-train" hidden>
+            <h3>Optimize model parameters</h3>
+            <p>
+              Cross-entropy loss and stochastic gradient descent power the
+              training loop, with accuracy checked after each epoch.
+            </p>
+            <pre><code>loss_fn = nn.CrossEntropyLoss()
+optimizer = torch.optim.SGD(model.parameters(), lr=1e-3)
+
+def train(dataloader, model, loss_fn, optimizer):
+    size = len(dataloader.dataset)
+    model.train()
+    for batch, (X, y) in enumerate(dataloader):
+        X, y = X.to(device), y.to(device)
+        pred = model(X)
+        loss = loss_fn(pred, y)
+
+        optimizer.zero_grad()
+        loss.backward()
+        optimizer.step()
+
+        if batch % 100 == 0:
+            current = batch * len(X)
+            print(f"loss: {loss.item():&gt;7f} [{current:&gt;5d}/{size:&gt;5d}]")</code></pre>
+          </article>
+
+          <article class="lab-panel" role="tabpanel" tabindex="0" id="panel-predict" aria-labelledby="tab-predict" hidden>
+            <h3>Save, load, and predict</h3>
+            <p>
+              After training, the notebook saves model weights, reloads the
+              state dictionary, and maps the highest logit to a class label.
+            </p>
+            <pre><code>torch.save(model.state_dict(), "model.pth")
+
+model = NeuralNetwork()
+model.load_state_dict(torch.load("model.pth"))
+
+classes = [
+    "T-shirt/top", "Trouser", "Pullover", "Dress", "Coat",
+    "Sandal", "Shirt", "Sneaker", "Bag", "Ankle boot",
+]
+
+model.eval()
+x, y = test_data[0][0], test_data[0][1]
+with torch.no_grad():
+    pred = model(x)
+    predicted = classes[pred[0].argmax(0)]
+    actual = classes[y]
+    print(f'Predicted: "{predicted}", Actual: "{actual}"')</code></pre>
+          </article>
+        </div>
+      </section>
+
+      <section class="setup-section" id="setup" aria-labelledby="setup-title">
+        <div class="section-heading">
+          <p class="eyebrow">Environment</p>
+          <h2 id="setup-title">Run the workshop on CARC systems</h2>
+        </div>
+        <div class="setup-grid">
+          <article class="setup-block">
+            <h3>Request a GPU session</h3>
+            <pre><code>salloc --partition=gpu --gres=gpu:1 --cpus-per-task=8 --mem=32GB --time=1:00:00</code></pre>
+          </article>
+          <article class="setup-block">
+            <h3>Bootcamp reservation option</h3>
+            <pre><code>salloc --partition=gpu --gres=gpu:1 --cpus-per-task=8 --mem=32GB --time=1:00:00 --reservation=bootcamp --account=hpcsuppt_613</code></pre>
+          </article>
+          <article class="setup-block wide">
+            <h3>Create the PyTorch environment</h3>
+            <pre><code>module purge
+module load conda
+git clone https://github.com/uschpc/Building-NeuralNetworks.git
+cd Building-NeuralNetworks
+python carc_conda_setup.py
+pip uninstall torch torchvision torchaudio -y
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126</code></pre>
+          </article>
+        </div>
+      </section>
+
+      <section class="materials-section" id="materials" aria-labelledby="materials-title">
+        <div class="section-heading">
+          <p class="eyebrow">Downloads</p>
+          <h2 id="materials-title">Workshop materials</h2>
+        </div>
+        <div class="materials-list">
+          <a href="assets/materials/building-neural-networks-workshop.pdf">
+            <span>Slides PDF</span>
+            <span>2.0 MB</span>
+          </a>
+          <a href="assets/materials/building-neural-networks-workshop.pptx">
+            <span>PowerPoint deck</span>
+            <span>6.9 MB</span>
+          </a>
+          <a href="assets/materials/ANN.ipynb">
+            <span>ANN notebook</span>
+            <span>16 KB</span>
+          </a>
+          <a href="assets/materials/carc_conda_setup.py">
+            <span>CARC conda setup script</span>
+            <span>16 KB</span>
+          </a>
+        </div>
+        <p class="source-note">
+          Adapted from the public workshop repository
+          <a href="https://github.com/uschpc/Building-NeuralNetworks">uschpc/Building-NeuralNetworks</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Building Neural Networks for Deep Learning Applications</p>
+      <p>USC Center for Advanced Research Computing</p>
+    </footer>
+
+    <script src="assets/site.js"></script>
+  </body>
+</html>
