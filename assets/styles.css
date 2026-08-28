@@ -734,9 +734,15 @@ footer p {
   text-decoration: underline;
 }
 
+.toc-list a.is-active {
+  color: var(--usc-cardinal);
+  font-weight: 900;
+  text-decoration: underline;
+}
+
 .slide-docs {
   display: grid;
-  gap: 24px;
+  gap: 18px;
   min-width: 0;
 }
 
@@ -744,17 +750,94 @@ footer p {
   margin-bottom: 4px;
 }
 
+.deck-viewer-toolbar {
+  display: none;
+  grid-template-columns: 46px minmax(0, 1fr) 46px;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 10px 26px rgba(45, 18, 10, 0.06);
+}
+
+.deck-enhanced .deck-viewer-toolbar {
+  display: grid;
+}
+
+.deck-arrow {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  place-items: center;
+  color: #ffffff;
+  background: var(--usc-cardinal);
+  border: 1px solid var(--usc-cardinal);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.deck-arrow:hover,
+.deck-arrow:focus-visible {
+  background: var(--usc-cardinal-dark);
+  border-color: var(--usc-cardinal-dark);
+}
+
+.deck-arrow svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.deck-viewer-status {
+  min-width: 0;
+  text-align: center;
+}
+
+.deck-viewer-status span,
+.deck-viewer-status strong {
+  display: block;
+}
+
+.deck-viewer-status span {
+  color: var(--usc-cardinal);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.deck-viewer-status strong {
+  overflow: hidden;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.15;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .slide-doc {
   display: grid;
   grid-template-columns: minmax(300px, 54%) minmax(260px, 1fr);
   gap: 24px;
   align-items: start;
+  min-height: 520px;
   padding: 20px;
   scroll-margin-top: 96px;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 8px;
   box-shadow: 0 10px 26px rgba(45, 18, 10, 0.06);
+}
+
+.slide-doc[hidden] {
+  display: none;
 }
 
 .slide-visual {
@@ -843,6 +926,10 @@ footer p {
     grid-template-columns: 1fr;
   }
 
+  .slide-doc {
+    min-height: auto;
+  }
+
   .deck-toc {
     position: static;
     max-height: none;
@@ -912,6 +999,20 @@ footer p {
   .deck-link-card,
   .slide-doc {
     padding: 14px;
+  }
+
+  .deck-viewer-toolbar {
+    grid-template-columns: 42px minmax(0, 1fr) 42px;
+    padding: 10px;
+  }
+
+  .deck-arrow {
+    width: 42px;
+    height: 42px;
+  }
+
+  .deck-viewer-status strong {
+    font-size: 1rem;
   }
 
   .toc-list {
