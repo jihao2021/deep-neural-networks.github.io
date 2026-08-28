@@ -4,12 +4,12 @@ Static GitHub Pages site for the "Building Neural Networks for Deep Learning App
 
 Live site: https://jihao2021.github.io/deep-neural-networks.github.io/
 
-Documented slide deck: https://jihao2021.github.io/deep-neural-networks.github.io/decks/building-neural-networks.html
+Slide deck page: https://jihao2021.github.io/deep-neural-networks.github.io/decks/building-neural-networks.html
 
 The site adapts material from `uschpc/Building-NeuralNetworks`:
 
 - Workshop slide deck and PDF
-- Slide-by-slide documentation for the workshop deck
+- Homepage slide deck with slide-by-slide notes
 - `ANN.ipynb` Fashion-MNIST PyTorch notebook
 - CARC conda setup script
 

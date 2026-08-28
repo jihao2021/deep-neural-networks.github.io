@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Slide-by-slide documentation for the Building Neural Networks for Deep Learning Applications workshop."
+      content="Slide viewer for the Building Neural Networks for Deep Learning Applications workshop."
     >
-    <title>Deck Documentation | Building Neural Networks</title>
-    <link rel="stylesheet" href="../assets/styles.css?v=20260828d">
+    <title>Slide Deck | Building Neural Networks</title>
+    <link rel="stylesheet" href="../assets/styles.css?v=20260828e">
   </head>
   <body class="docs-page">
     <header class="topbar">
@@ -31,13 +31,11 @@
     <main>
       <section class="doc-hero" aria-labelledby="doc-title">
         <a class="breadcrumb" href="../index.html">Home</a>
-        <p class="eyebrow">Documented Deck</p>
-        <h1 id="doc-title">Introduction to Artificial Neural Networks</h1>
+        <p class="eyebrow">Slide Deck</p>
+        <h1 id="doc-title">Building Neural Networks Slide Deck</h1>
         <p class="doc-intro">
-          Slide-by-slide documentation for the workshop deck by Hao Ji,
-          USC Center for Advanced Research Computing. Use this as presenter
-          notes, learner review material, or a reference while running the
-          Fashion-MNIST notebook.
+          Browse the workshop slides in a fixed viewer. Use the resource links
+          above to download the PDF, PowerPoint, or notebook.
         </p>
         <div class="deck-actions" aria-label="Deck resources">
           <a class="button on-light primary" href="../assets/materials/building-neural-networks-workshop.pdf">
@@ -128,8 +126,8 @@
 
         <div class="slide-docs">
           <div class="section-heading slide-doc-heading">
-            <p class="eyebrow">Slide Notes</p>
-            <h2 id="slides-title">Teaching documentation</h2>
+            <p class="eyebrow">Slides</p>
+            <h2 id="slides-title">Slide viewer</h2>
           </div>
 
           <div class="deck-viewer-toolbar" aria-label="Slide navigation">
@@ -149,632 +147,202 @@
             </button>
           </div>
 
-          <article class="slide-doc" id="slide-01">
+          <article class="slide-doc slide-only" id="slide-01" data-slide-title="Introduction to Artificial Neural Networks">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-01.png" alt="Slide 1: Introduction to Artificial Neural Networks." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 01</p>
-              <h2>Introduction to Artificial Neural Networks</h2>
-              <p>
-                Opens the workshop and frames the session as a practical
-                introduction to neural networks for deep-learning applications.
-              </p>
-              <ul>
-                <li>Presenter: Hao Ji, Data Scientist at USC CARC.</li>
-                <li>Set expectations: concepts first, then PyTorch practice.</li>
-                <li>Good moment to ask learners about prior Python, GPU, or machine-learning experience.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-02">
+          <article class="slide-doc slide-only" id="slide-02" data-slide-title="Workshop Content">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-02.png" alt="Slide 2: Content outline." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 02</p>
-              <h2>Workshop Content</h2>
-              <p>
-                Establishes the learning path: introduction, neural networks,
-                applications, and hands-on PyTorch.
-              </p>
-              <ul>
-                <li>Use this slide as the roadmap for the whole session.</li>
-                <li>The final section is the longest because it moves from lecture into code.</li>
-                <li>Signal that the earlier concepts will reappear in the notebook.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-03">
+          <article class="slide-doc slide-only" id="slide-03" data-slide-title="Deep Learning In Context">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-03.png" alt="Slide 3: Introduction to deep learning and common applications." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 03</p>
-              <h2>Deep Learning In Context</h2>
-              <p>
-                Defines deep learning as a subfield of machine learning and
-                connects it to artificial neural networks.
-              </p>
-              <ul>
-                <li>Examples include computer vision, text generation, speech recognition, and game AI.</li>
-                <li>The examples help learners connect abstract networks to familiar products.</li>
-                <li>Emphasize that deep learning models learn representations from data instead of hand-coded rules.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-04">
+          <article class="slide-doc slide-only" id="slide-04" data-slide-title="Why Deep Learning Grew Quickly">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-04.png" alt="Slide 4: Recent drivers of deep learning." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 04</p>
-              <h2>Why Deep Learning Grew Quickly</h2>
-              <p>
-                Explains why deep learning has advanced rapidly: more data,
-                better storage, and stronger compute.
-              </p>
-              <ul>
-                <li>Connect GPU acceleration to the workshop's CARC environment setup.</li>
-                <li>Make the point that data and compute shape what models are practical.</li>
-                <li>This prepares learners for why the lab requests GPU resources.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-05">
+          <article class="slide-doc slide-only" id="slide-05" data-slide-title="Transition To Neural Networks">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-05.png" alt="Slide 5: Introduction to deep learning transition visual." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 05</p>
-              <h2>Transition To Neural Networks</h2>
-              <p>
-                A visual transition slide that gives learners a pause before
-                moving from broad deep-learning motivation into network structure.
-              </p>
-              <ul>
-                <li>Use this moment to recap the previous examples.</li>
-                <li>Bridge from applications to the components that make predictions possible.</li>
-                <li>Preview the input-hidden-output layer vocabulary used next.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-06">
+          <article class="slide-doc slide-only" id="slide-06" data-slide-title="Biological And Artificial Neurons">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-06.png" alt="Slide 6: Biological neuron and artificial neural network comparison." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 06</p>
-              <h2>Biological And Artificial Neurons</h2>
-              <p>
-                Introduces the common analogy between biological neurons and
-                artificial neural-network units.
-              </p>
-              <ul>
-                <li>Inputs are combined, transformed, and passed forward.</li>
-                <li>Weights control how strongly each input influences a neuron.</li>
-                <li>Keep the analogy lightweight: the artificial model is mathematical, not a full brain simulation.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-07">
+          <article class="slide-doc slide-only" id="slide-07" data-slide-title="Input, Hidden, And Output Layers">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-07.png" alt="Slide 7: Input, hidden, and output layers." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 07</p>
-              <h2>Input, Hidden, And Output Layers</h2>
-              <p>
-                Names the three layer types used in a neural network and explains
-                that deep networks have more hidden layers.
-              </p>
-              <ul>
-                <li>The input layer receives features, such as image pixels.</li>
-                <li>Hidden layers learn intermediate representations.</li>
-                <li>The output layer produces task-specific scores or predictions.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-08">
+          <article class="slide-doc slide-only" id="slide-08" data-slide-title="Fashion-MNIST Classification Task">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-08.png" alt="Slide 8: Fashion-MNIST classification task." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 08</p>
-              <h2>Fashion-MNIST Classification Task</h2>
-              <p>
-                Introduces the lab problem: classify 28 x 28 grayscale clothing
-                images into ten categories.
-              </p>
-              <ul>
-                <li>The dataset has 60,000 training images and 10,000 test images.</li>
-                <li>The class labels include shirts, shoes, bags, trousers, and related items.</li>
-                <li>This is a clear first neural-network task because inputs and labels are easy to inspect.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-09">
+          <article class="slide-doc slide-only" id="slide-09" data-slide-title="Inputs And Logits">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-09.png" alt="Slide 9: Input shape and logits." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 09</p>
-              <h2>Inputs And Logits</h2>
-              <p>
-                Shows how an image becomes model input and how the network makes
-                predictions from logits.
-              </p>
-              <ul>
-                <li>A 28 x 28 image becomes 784 numeric input features after flattening.</li>
-                <li>Logits are raw class scores before selecting the highest-scoring label.</li>
-                <li>This connects directly to the notebook's final prediction step.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-10">
+          <article class="slide-doc slide-only" id="slide-10" data-slide-title="Weights, Bias, And ReLU">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-10.png" alt="Slide 10: Weighted sum and ReLU activation example." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 10</p>
-              <h2>Weights, Bias, And ReLU</h2>
-              <p>
-                Walks through the first hidden-layer computation: multiply inputs
-                by weights, add a bias, then apply an activation function.
-              </p>
-              <ul>
-                <li>Weights usually start with random initialization.</li>
-                <li>The bias shifts the weighted sum before activation.</li>
-                <li>ReLU keeps positive values and clips negative values to zero.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-11">
+          <article class="slide-doc slide-only" id="slide-11" data-slide-title="Activation Calculation Review">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-11.png" alt="Slide 11: Activation calculation review." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 11</p>
-              <h2>Activation Calculation Review</h2>
-              <p>
-                Reinforces the single-neuron calculation so learners can see how
-                a numeric input becomes an activation.
-              </p>
-              <ul>
-                <li>Separate the linear step from the activation step.</li>
-                <li>Use the notation to explain which layer the value belongs to.</li>
-                <li>This prepares learners for thinking about many neurons at once.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-12">
+          <article class="slide-doc slide-only" id="slide-12" data-slide-title="Moving Activations Forward">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-12.png" alt="Slide 12: Second-layer weighted sum and activation." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 12</p>
-              <h2>Moving Activations Forward</h2>
-              <p>
-                Extends the calculation into another layer, where earlier
-                activations become the inputs to the next set of weights.
-              </p>
-              <ul>
-                <li>Each layer transforms the representation created by the previous layer.</li>
-                <li>Deep networks repeat this pattern many times.</li>
-                <li>The same idea appears in PyTorch as stacked linear and activation layers.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-13">
+          <article class="slide-doc slide-only" id="slide-13" data-slide-title="Three Training Steps">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-13.png" alt="Slide 13: Three steps to training a neural network." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 13</p>
-              <h2>Three Training Steps</h2>
-              <p>
-                Summarizes training as a loop of prediction, error measurement,
-                and weight updates.
-              </p>
-              <ul>
-                <li>Forward propagation produces predictions.</li>
-                <li>The loss function compares predictions with labels.</li>
-                <li>Backward propagation computes updates that reduce future error.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-14">
+          <article class="slide-doc slide-only" id="slide-14" data-slide-title="Training Pipeline">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-14.png" alt="Slide 14: Training pipeline." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 14</p>
-              <h2>Training Pipeline</h2>
-              <p>
-                Names the main choices in a training workflow: model, loss
-                function, and optimizer.
-              </p>
-              <ul>
-                <li>The model defines how inputs become predictions.</li>
-                <li>The loss function defines what error means for the task.</li>
-                <li>The optimizer defines how parameters are updated during training.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-15">
+          <article class="slide-doc slide-only" id="slide-15" data-slide-title="Deep Learning Applications">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-15.png" alt="Slide 15: Deep learning applications." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 15</p>
-              <h2>Deep Learning Applications</h2>
-              <p>
-                Marks the shift from neural-network mechanics to examples of
-                where deep learning is used.
-              </p>
-              <ul>
-                <li>Use this as a discussion point for domain-specific research use cases.</li>
-                <li>Connect application examples to data modalities such as images, text, and audio.</li>
-                <li>Prepare learners for why frameworks provide domain libraries.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-16">
+          <article class="slide-doc slide-only" id="slide-16" data-slide-title="Neural-Network Packages">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-16.png" alt="Slide 16: Neural network packages from Facebook and Google." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 16</p>
-              <h2>Neural-Network Packages</h2>
-              <p>
-                Introduces the major framework ecosystem, including PyTorch and
-                TensorFlow.
-              </p>
-              <ul>
-                <li>PyTorch is the framework used in this workshop notebook.</li>
-                <li>Frameworks handle tensors, automatic differentiation, model layers, and optimization tools.</li>
-                <li>This slide is a useful bridge from concept diagrams to runnable code.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-17">
+          <article class="slide-doc slide-only" id="slide-17" data-slide-title="PyTorch Tensors">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-17.png" alt="Slide 17: PyTorch tensors." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 17</p>
-              <h2>PyTorch Tensors</h2>
-              <p>
-                Defines tensors as the core data structure for model inputs,
-                outputs, and parameters.
-              </p>
-              <ul>
-                <li>Tensors are similar to arrays and matrices.</li>
-                <li>They can run on CPUs, GPUs, and other accelerators.</li>
-                <li>PyTorch tensors support automatic differentiation for training.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-18">
+          <article class="slide-doc slide-only" id="slide-18" data-slide-title="PyTorch Workflow">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-18.png" alt="Slide 18: PyTorch machine-learning workflow." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 18</p>
-              <h2>PyTorch Workflow</h2>
-              <p>
-                Gives the notebook roadmap: work with data, create the model,
-                optimize parameters, and save the trained model.
-              </p>
-              <ul>
-                <li>This is the table of contents for the hands-on lab.</li>
-                <li>The homepage lab tabs follow this same sequence.</li>
-                <li>Make clear that each workflow step maps to a concrete notebook cell.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-19">
+          <article class="slide-doc slide-only" id="slide-19" data-slide-title="Lab Task Restated">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-19.png" alt="Slide 19: Fashion-MNIST PyTorch tutorial task." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 19</p>
-              <h2>Lab Task Restated</h2>
-              <p>
-                Reintroduces Fashion-MNIST at the start of the PyTorch tutorial
-                so learners know exactly what the code will solve.
-              </p>
-              <ul>
-                <li>The model learns to choose one of ten clothing categories.</li>
-                <li>The input images are small enough for a beginner-friendly lab.</li>
-                <li>Use this slide before switching attention to the notebook.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-20">
+          <article class="slide-doc slide-only" id="slide-20" data-slide-title="Anaconda And Jupyter Setup">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-20.png" alt="Slide 20: Anaconda and Jupyter Kernel setup." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 20</p>
-              <h2>Anaconda And Jupyter Setup</h2>
-              <p>
-                Explains the workshop environment path: create a conda
-                environment, register a Jupyter kernel, then run the notebook
-                through Open OnDemand.
-              </p>
-              <ul>
-                <li>Point learners to the GitHub source repository before setup.</li>
-                <li>Use the provided setup script to install the common packages.</li>
-                <li>Older GPU nodes may need the PyTorch reinstall command from the setup section.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-21">
+          <article class="slide-doc slide-only" id="slide-21" data-slide-title="CARC OnDemand">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-21.png" alt="Slide 21: CARC OnDemand." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 21</p>
-              <h2>CARC OnDemand</h2>
-              <p>
-                Points learners to the CARC OnDemand entry point for cluster
-                access and notebook sessions.
-              </p>
-              <ul>
-                <li>Have participants confirm VPN or USC secure network access before continuing.</li>
-                <li>Use this as the handoff from slides to the computing environment.</li>
-                <li>Keep the CARC site visible if learners need account or system documentation.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-22">
+          <article class="slide-doc slide-only" id="slide-22" data-slide-title="Working With Data">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-22.png" alt="Slide 22: TorchVision datasets and DataLoader." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 22</p>
-              <h2>Working With Data</h2>
-              <p>
-                Introduces the PyTorch data primitives used in the notebook:
-                Dataset and DataLoader.
-              </p>
-              <ul>
-                <li>Dataset stores samples and labels.</li>
-                <li>DataLoader wraps a Dataset for batching and iteration.</li>
-                <li>TorchVision provides ready-to-use datasets such as Fashion-MNIST, CIFAR, and COCO.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-23">
+          <article class="slide-doc slide-only" id="slide-23" data-slide-title="Import Required Modules">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-23.png" alt="Slide 23: Importing modules for training and test datasets." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 23</p>
-              <h2>Import Required Modules</h2>
-              <p>
-                Starts the notebook implementation by importing PyTorch, neural
-                network layers, data loading utilities, and TorchVision datasets.
-              </p>
-              <ul>
-                <li>Imports define the major pieces used across the notebook.</li>
-                <li>Point out that `nn` contains the model-building blocks.</li>
-                <li>`ToTensor` converts image data into tensor form for the model.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-24">
+          <article class="slide-doc slide-only" id="slide-24" data-slide-title="Define Training And Test Datasets">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-24.png" alt="Slide 24: Defining training and test datasets." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 24</p>
-              <h2>Define Training And Test Datasets</h2>
-              <p>
-                Shows the dataset creation step for downloading train and test
-                splits of Fashion-MNIST.
-              </p>
-              <ul>
-                <li>`train=True` selects the 60,000-image training split.</li>
-                <li>`train=False` selects the 10,000-image test split.</li>
-                <li>The `transform=ToTensor()` argument prepares samples for PyTorch operations.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-25">
+          <article class="slide-doc slide-only" id="slide-25" data-slide-title="Define DataLoaders">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-25.png" alt="Slide 25: Defining DataLoader." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 25</p>
-              <h2>Define DataLoaders</h2>
-              <p>
-                Wraps the train and test datasets in DataLoader objects so the
-                training code can work batch by batch.
-              </p>
-              <ul>
-                <li>The notebook uses a batch size of 64.</li>
-                <li>Batching makes training more efficient and stable than one image at a time.</li>
-                <li>The first printed shape check confirms the model will receive `[N, C, H, W]` tensors.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-26">
+          <article class="slide-doc slide-only" id="slide-26" data-slide-title="Create The Model">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-26.png" alt="Slide 26: Creating neural network models and checking GPU availability." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 26</p>
-              <h2>Create The Model</h2>
-              <p>
-                Moves from data preparation to model definition, including a GPU
-                availability check.
-              </p>
-              <ul>
-                <li>The notebook chooses `cuda` when a GPU is available, otherwise `cpu`.</li>
-                <li>The model inherits from `nn.Module`.</li>
-                <li>The architecture uses flattening, linear layers, and ReLU activations.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-27">
+          <article class="slide-doc slide-only" id="slide-27" data-slide-title="Choose Loss And Optimizer">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-27.png" alt="Slide 27: Optimizing model parameters." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 27</p>
-              <h2>Choose Loss And Optimizer</h2>
-              <p>
-                Connects the training pipeline to code by defining cross-entropy
-                loss and stochastic gradient descent.
-              </p>
-              <ul>
-                <li>Cross-entropy fits multi-class classification problems.</li>
-                <li>SGD updates model parameters after gradients are computed.</li>
-                <li>The learning rate controls the size of each optimizer step.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-28">
+          <article class="slide-doc slide-only" id="slide-28" data-slide-title="Define The Training Function">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-28.png" alt="Slide 28: Defining training loop." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 28</p>
-              <h2>Define The Training Function</h2>
-              <p>
-                Documents the core training loop: move data to the device,
-                compute predictions and loss, then backpropagate updates.
-              </p>
-              <ul>
-                <li>`model.train()` puts the model in training mode.</li>
-                <li>`optimizer.zero_grad()` clears old gradients before each update.</li>
-                <li>`loss.backward()` and `optimizer.step()` are the key backpropagation actions.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-29">
+          <article class="slide-doc slide-only" id="slide-29" data-slide-title="Evaluate On Test Data">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-29.png" alt="Slide 29: Defining test dataset or test function." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 29</p>
-              <h2>Evaluate On Test Data</h2>
-              <p>
-                Shows the evaluation side of the workflow, where the trained
-                model is checked on held-out test examples.
-              </p>
-              <ul>
-                <li>`model.eval()` switches to evaluation behavior.</li>
-                <li>`torch.no_grad()` avoids unnecessary gradient tracking.</li>
-                <li>Accuracy and average loss give quick feedback about model performance.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-30">
+          <article class="slide-doc slide-only" id="slide-30" data-slide-title="Run The Epoch Loop">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-30.png" alt="Slide 30: Training loop over epochs." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 30</p>
-              <h2>Run The Epoch Loop</h2>
-              <p>
-                Combines training and evaluation into multiple epochs so learners
-                can watch loss decrease and accuracy improve.
-              </p>
-              <ul>
-                <li>The notebook runs five epochs.</li>
-                <li>Each epoch calls the training function and then the test function.</li>
-                <li>This is the clearest place to discuss underfitting, overfitting, and runtime tradeoffs.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-31">
+          <article class="slide-doc slide-only" id="slide-31" data-slide-title="Save Model Weights">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-31.png" alt="Slide 31: Saving models." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 31</p>
-              <h2>Save Model Weights</h2>
-              <p>
-                Introduces model persistence by saving the model's internal state
-                dictionary.
-              </p>
-              <ul>
-                <li>`state_dict()` contains the learned parameters.</li>
-                <li>The notebook writes those parameters to `model.pth`.</li>
-                <li>Saving weights lets learners reuse a trained model without retraining immediately.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-32">
+          <article class="slide-doc slide-only" id="slide-32" data-slide-title="Load Model Weights">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-32.png" alt="Slide 32: Loading models." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 32</p>
-              <h2>Load Model Weights</h2>
-              <p>
-                Shows that loading requires recreating the same model structure
-                before applying the saved state dictionary.
-              </p>
-              <ul>
-                <li>The architecture must match the saved parameters.</li>
-                <li>`load_state_dict()` restores the learned weights.</li>
-                <li>After loading, the model is ready for evaluation or inference.</li>
-              </ul>
-            </div>
           </article>
 
-          <article class="slide-doc" id="slide-33">
+          <article class="slide-doc slide-only" id="slide-33" data-slide-title="Make A Prediction">
             <figure class="slide-visual">
               <img src="../assets/slides/building-neural-networks/slide-33.png" alt="Slide 33: Making predictions." loading="lazy" width="1600" height="900">
             </figure>
-            <div class="slide-body">
-              <p class="slide-kicker">Slide 33</p>
-              <h2>Make A Prediction</h2>
-              <p>
-                Finishes the workflow by selecting a test image, running the
-                model, and translating the highest logit into a class name.
-              </p>
-              <ul>
-                <li>Use `model.eval()` and `torch.no_grad()` for inference.</li>
-                <li>`argmax` selects the most likely class index.</li>
-                <li>The final printout compares the predicted label with the actual label.</li>
-              </ul>
-            </div>
           </article>
         </div>
       </section>
@@ -785,6 +353,6 @@
       <p>USC Center for Advanced Research Computing</p>
     </footer>
 
-    <script src="../assets/site.js?v=20260828d"></script>
+    <script src="../assets/site.js?v=20260828e"></script>
   </body>
 </html>

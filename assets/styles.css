@@ -475,6 +475,35 @@ main > section:not(.hero) {
   box-shadow: 0 14px 34px rgba(45, 18, 10, 0.1);
 }
 
+.home-deck-notes {
+  display: grid;
+  gap: 10px;
+  padding: clamp(18px, 3vw, 28px);
+  border-top: 1px solid var(--line);
+}
+
+.home-deck-notes h3 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.25rem, 2vw, 1.8rem);
+  line-height: 1.12;
+  letter-spacing: 0;
+}
+
+.home-deck-notes p:not(.slide-kicker) {
+  max-width: 900px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.home-deck-notes ul {
+  display: grid;
+  gap: 8px;
+  margin: 6px 0 0;
+  padding-left: 20px;
+  color: #313b49;
+}
+
 .home-deck-links {
   display: flex;
   align-items: center;
@@ -888,6 +917,11 @@ footer p {
   border: 1px solid var(--line);
   border-radius: 8px;
   box-shadow: 0 10px 26px rgba(45, 18, 10, 0.06);
+}
+
+.slide-doc.slide-only {
+  grid-template-columns: 1fr;
+  min-height: auto;
 }
 
 .slide-doc[hidden] {
