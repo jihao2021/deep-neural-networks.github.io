@@ -5,6 +5,7 @@ Static GitHub Pages site for the "Building Neural Networks for Deep Learning App
 The site adapts material from `uschpc/Building-NeuralNetworks`:
 
 - Workshop slide deck and PDF
+- Slide-by-slide documentation for the workshop deck
 - `ANN.ipynb` Fashion-MNIST PyTorch notebook
 - CARC conda setup script
 

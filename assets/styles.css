@@ -337,6 +337,59 @@ main > section:not(.hero) {
   font-weight: 800;
 }
 
+.deck-link-card {
+  display: grid;
+  grid-template-columns: minmax(280px, 460px) 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.deck-link-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.deck-link-card h3 {
+  margin: 6px 0 10px;
+  font-size: clamp(1.35rem, 2vw, 2rem);
+  line-height: 1.15;
+}
+
+.deck-link-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.deck-meta {
+  color: var(--green);
+  font-size: 0.82rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.text-link {
+  display: inline-flex;
+  margin-top: 18px;
+  color: var(--blue);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.text-link:hover,
+.text-link:focus-visible {
+  color: var(--blue-dark);
+  text-decoration: underline;
+}
+
 .lab-layout {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -473,6 +526,172 @@ footer p {
   margin: 0;
 }
 
+.docs-page {
+  background: #f4f7fb;
+}
+
+.doc-hero {
+  padding-bottom: 46px;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  margin-bottom: 26px;
+  color: var(--blue);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.breadcrumb:hover,
+.breadcrumb:focus-visible {
+  text-decoration: underline;
+}
+
+.doc-hero h1 {
+  color: var(--ink);
+  font-size: clamp(2.3rem, 5vw, 4.6rem);
+}
+
+.doc-intro {
+  max-width: 820px;
+  margin: 20px 0 24px;
+  color: var(--muted);
+  font-size: 1.16rem;
+}
+
+.deck-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.button.on-light {
+  color: var(--blue);
+  background: #ffffff;
+  border-color: var(--line);
+}
+
+.button.on-light.primary {
+  color: #ffffff;
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.deck-summary {
+  padding-top: 30px;
+}
+
+.deck-shell {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.deck-toc {
+  position: sticky;
+  top: 96px;
+  max-height: calc(100vh - 120px);
+  overflow: auto;
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.toc-title {
+  margin: 0 0 12px;
+  color: var(--ink);
+  font-weight: 900;
+}
+
+.toc-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 22px;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
+.toc-list a {
+  text-decoration: none;
+}
+
+.toc-list a:hover,
+.toc-list a:focus-visible {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.slide-docs {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+
+.slide-doc-heading {
+  margin-bottom: 4px;
+}
+
+.slide-doc {
+  display: grid;
+  grid-template-columns: minmax(300px, 54%) minmax(260px, 1fr);
+  gap: 24px;
+  align-items: start;
+  padding: 20px;
+  scroll-margin-top: 96px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 10px 26px rgba(32, 45, 66, 0.06);
+}
+
+.slide-visual {
+  margin: 0;
+}
+
+.slide-visual img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.slide-body {
+  min-width: 0;
+}
+
+.slide-kicker {
+  margin: 0 0 8px;
+  color: var(--green);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.slide-body h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.35rem, 2vw, 2rem);
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.slide-body p {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+
+.slide-body ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 18px;
+}
+
 @media (max-width: 980px) {
   .topbar {
     align-items: flex-start;
@@ -501,6 +720,22 @@ footer p {
   .slide-grid,
   .setup-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .deck-link-card,
+  .deck-shell,
+  .slide-doc {
+    grid-template-columns: 1fr;
+  }
+
+  .deck-toc {
+    position: static;
+    max-height: none;
+  }
+
+  .toc-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-left: 18px;
   }
 }
 
@@ -540,6 +775,15 @@ footer p {
   .module-grid,
   .slide-grid,
   .setup-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .deck-link-card,
+  .slide-doc {
+    padding: 14px;
+  }
+
+  .toc-list {
     grid-template-columns: 1fr;
   }
 
